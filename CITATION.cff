@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: BuildCanon
+type: software
+message: "If BuildCanon supports your work, cite this repository and version."
+authors:
+  - family-names: Kher
+    given-names: Mohammad
+version: 1.0.0
+date-released: 2026-07-01
+license: MIT
+repository-code: "https://github.com/bestwaydm/buildcanon"
+keywords:
+  - agent skills
+  - AI coding agents
+  - product engineering
+  - software engineering

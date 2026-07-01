@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 260" role="img" aria-labelledby="title desc">
+  <title id="title">BuildCanon logo</title>
+  <desc id="desc">BuildCanon monogram and wordmark.</desc>
+  <rect width="1040" height="260" rx="38" fill="#101216"/>
+  <g transform="translate(34 34) scale(.75)">
+    <rect width="256" height="256" rx="54" fill="#171A1F" stroke="#30363E" stroke-width="4"/>
+    <path d="M61 57h57c33 0 52 15 52 42 0 16-8 28-22 35 19 7 29 21 29 41 0 31-22 49-59 49H61V57Zm45 64c15 0 23-7 23-20s-8-19-23-19H98v39h8Zm5 78c17 0 26-8 26-23 0-14-9-22-26-22H98v45h13Z" fill="#F6F7F2"/>
+    <path d="M205 75c-13-12-28-18-47-18-17 0-31 5-43 14l19 28c7-5 14-7 23-7 11 0 20 4 27 11l21-28Zm-48 89c-9 0-17-3-23-9l-20 29c12 10 27 15 44 15 19 0 35-6 48-19l-22-27c-7 7-16 11-27 11Z" fill="#B7FF3C"/>
+    <rect x="184" y="45" width="27" height="27" rx="7" fill="#FF625C"/>
+  </g>
+  <text x="258" y="139" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="84" font-weight="850" letter-spacing="-4" fill="#F6F7F2">Build</text>
+  <text x="468" y="139" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="84" font-weight="850" letter-spacing="-4" fill="#B7FF3C">Canon</text>
+  <text x="263" y="187" font-family="SFMono-Regular,Consolas,monospace" font-size="21" font-weight="700" letter-spacing="2.2" fill="#9DA6B2">PRODUCT ENGINEERING STANDARD FOR AI AGENTS</text>
+</svg>

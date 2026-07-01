@@ -1,0 +1,30 @@
+name: Feature request
+description: Propose a portable improvement to BuildCanon
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What recurring agent or product-engineering failure should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Portability and compatibility impact
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or examples
