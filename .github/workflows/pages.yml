@@ -32,7 +32,7 @@ jobs:
           cp assets/brand/buildcanon-mark.svg website/assets/buildcanon-mark.svg
           touch website/.nojekyll
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: website
   deploy:
